@@ -130,9 +130,10 @@ Os cardápios e exercícios de exemplo também podem ser alterados nesse mesmo a
 
 ## Equipe
 
-Luccas Moreira Rodrigues
-Lucas de Freitas Moura
-Paulo Robert Santos Barbosa
-Ryhan Mendes da Silva
+- Luccas Moreira Rodrigues
+- Lucas de Freitas Moura
+- Paulo Robert Santos Barbosa
+- Ryhan Mendes da Silva
+
 
 Projeto acadêmico desenvolvido para a disciplina Laboratorio de Engenharia de Software do curso de Análise e Desenvolvimento de Sistemas na Fatec Guarulhos
